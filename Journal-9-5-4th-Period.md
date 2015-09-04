@@ -1,0 +1,2 @@
+What algorithmic art might you make?
+I think that we are going to make simple geometric shapes such as a ellipse or a quadrilateral because these shapes involve numbers to be created, and algorithms usually have something to do with umbers. For example, a circle has a circumference and a diameter which are the two things that are measured in some kind of numerical unit, and without them a circle can't be a circle. 
